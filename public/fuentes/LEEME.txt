@@ -1,0 +1,2 @@
+D-DIN, D-DIN Condensed (Datto Inc., https://github.com/amcchord/datto-d-din) y Roboto Condensed (Google): SIL Open Font License 1.1.
+Se usan en lugar de DIN Alternate y Dax Condensed, que tienen licencia comercial.

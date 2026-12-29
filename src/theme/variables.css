@@ -1,0 +1,15 @@
+:root {
+  --ion-font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --ion-color-primary: #a8261f;
+  --ion-color-primary-rgb: 168, 38, 31;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #94211b;
+  --ion-color-primary-tint: #b13c35;
+}
+.ion-palette-dark {
+  --ion-color-primary: #e5544b;
+  --ion-color-primary-rgb: 229, 84, 75;
+  --ion-color-primary-shade: #ca4a42;
+  --ion-color-primary-tint: #e8655d;
+}
